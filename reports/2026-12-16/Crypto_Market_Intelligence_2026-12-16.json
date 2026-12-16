@@ -1,17 +1,17 @@
 {
   "report_date": "2026-12-16",
   "timezone": "Asia/Taipei",
-  "generated_at": "2026-12-16T01:56:25.811898+08:00",
+  "generated_at": "2026-12-16T18:47:57.565211+08:00",
   "market": {
     "btc_usd": {
       "symbol": "BTC",
       "quote_currency": "USD",
-      "price": 44990.0,
-      "market_cap": 905544052958.0,
-      "volume_24h": 38984489054.0,
-      "change_24h_pct": -3.49224,
-      "change_7d_pct": -3.0536,
-      "observed_at": "2026-12-15T17:56:24.781974+00:00",
+      "price": 43614.0,
+      "market_cap": 877709469745.0,
+      "volume_24h": 32617821845.0,
+      "change_24h_pct": -3.70806,
+      "change_7d_pct": -9.7439,
+      "observed_at": "2026-12-16T10:47:55.561789+00:00",
       "provider": "coingecko",
       "source_url": "https://api.coingecko.com/api/v3/coins/markets",
       "raw": {
@@ -20,60 +20,60 @@
           "symbol": "btc",
           "name": "Bitcoin",
           "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-          "current_price": 44990,
-          "market_cap": 905544052958,
+          "current_price": 43614,
+          "market_cap": 877709469745,
           "market_cap_rank": 1,
-          "fully_diluted_valuation": 905544052958,
-          "total_volume": 38984489054,
-          "high_24h": 46815,
-          "low_24h": 43666,
-          "price_change_24h": -1628.0107334983986,
-          "price_change_percentage_24h": -3.49224,
-          "market_cap_change_24h": -32613022157.8927,
-          "market_cap_change_percentage_24h": -3.47629,
+          "fully_diluted_valuation": 877709469745,
+          "total_volume": 32617821845,
+          "high_24h": 45936,
+          "low_24h": 43560,
+          "price_change_24h": -1691.0548763290062,
+          "price_change_percentage_24h": -3.70806,
+          "market_cap_change_24h": -34031448899.55603,
+          "market_cap_change_percentage_24h": -3.73258,
           "circulating_supply": 20124390.625,
           "total_supply": 20124390.625,
           "max_supply": 21000000.0,
           "ath": 126080,
-          "ath_change_percentage": -64.31635,
+          "ath_change_percentage": -65.40748,
           "ath_date": "2025-10-06T10:57:42.000Z",
           "atl": 67.81,
-          "atl_change_percentage": 66247.97956,
+          "atl_change_percentage": 64219.21061,
           "atl_date": "2013-07-05T16:00:00.000Z",
           "roi": null,
-          "last_updated": "2026-12-15T17:55:55.000Z",
-          "price_change_percentage_24h_in_currency": -3.49224,
-          "price_change_percentage_7d_in_currency": -3.0536
+          "last_updated": "2026-12-16T10:46:48.000Z",
+          "price_change_percentage_24h_in_currency": -3.70806,
+          "price_change_percentage_7d_in_currency": -9.7439
         },
         "tether": {
           "id": "tether",
           "symbol": "usdt",
           "name": "Tether",
           "image": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
-          "current_price": 0.999285,
-          "market_cap": 171770499499,
+          "current_price": 0.999057,
+          "market_cap": 171731159558,
           "market_cap_rank": 2,
-          "fully_diluted_valuation": 177233542185,
-          "total_volume": 53146052291,
-          "high_24h": 0.999526,
-          "low_24h": 0.99906,
-          "price_change_24h": -0.00022138409338035,
-          "price_change_percentage_24h": -0.02215,
-          "market_cap_change_24h": -38029077.19262695,
-          "market_cap_change_percentage_24h": -0.02213,
+          "fully_diluted_valuation": 177192951064,
+          "total_volume": 46079511609,
+          "high_24h": 0.999363,
+          "low_24h": 0.998871,
+          "price_change_24h": -0.000257030696627192,
+          "price_change_percentage_24h": -0.02562,
+          "market_cap_change_24h": -44181858.75491333,
+          "market_cap_change_percentage_24h": -0.02572,
           "circulating_supply": 171893315991.7403,
           "total_supply": 177360264771.9162,
           "max_supply": null,
           "ath": 1.32,
-          "ath_change_percentage": -24.47367,
+          "ath_change_percentage": -24.49095,
           "ath_date": "2018-07-23T16:00:00.000Z",
           "atl": 0.572521,
-          "atl_change_percentage": 74.54126,
+          "atl_change_percentage": 74.50131,
           "atl_date": "2015-03-01T16:00:00.000Z",
           "roi": null,
-          "last_updated": "2026-12-15T17:55:55.000Z",
-          "price_change_percentage_24h_in_currency": -0.02215,
-          "price_change_percentage_7d_in_currency": -0.0349
+          "last_updated": "2026-12-16T10:46:48.000Z",
+          "price_change_percentage_24h_in_currency": -0.02562,
+          "price_change_percentage_7d_in_currency": -0.0512
         }
       },
       "inferred": false
@@ -81,12 +81,12 @@
     "btc_twd": {
       "symbol": "BTC",
       "quote_currency": "TWD",
-      "price": 1489323.0,
-      "market_cap": 29976678462650.0,
-      "volume_24h": 1290523072396.0,
-      "change_24h_pct": -3.39727,
-      "change_7d_pct": -3.0536,
-      "observed_at": "2026-12-15T17:56:24.781974+00:00",
+      "price": 1444164.0,
+      "market_cap": 29062929245595.0,
+      "volume_24h": 1080049243057.0,
+      "change_24h_pct": -3.71143,
+      "change_7d_pct": -9.7439,
+      "observed_at": "2026-12-16T10:47:55.561789+00:00",
       "provider": "coingecko",
       "source_url": "https://api.coingecko.com/api/v3/coins/markets",
       "raw": {
@@ -95,30 +95,30 @@
           "symbol": "btc",
           "name": "Bitcoin",
           "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-          "current_price": 1489323,
-          "market_cap": 29976678462650,
+          "current_price": 1444164,
+          "market_cap": 29062929245595,
           "market_cap_rank": 1,
-          "fully_diluted_valuation": 29976678462650,
-          "total_volume": 1290523072396,
-          "high_24h": 1549725,
-          "low_24h": 1445508,
-          "price_change_24h": -53892.85494437511,
-          "price_change_percentage_24h": -3.39727,
-          "market_cap_change_24h": -1079605211616.8242,
-          "market_cap_change_percentage_24h": -3.47629,
+          "fully_diluted_valuation": 29062929245595,
+          "total_volume": 1080049243057,
+          "high_24h": 1521034,
+          "low_24h": 1442375,
+          "price_change_24h": -55994.61999134091,
+          "price_change_percentage_24h": -3.71143,
+          "market_cap_change_24h": -1126857605604.1836,
+          "market_cap_change_percentage_24h": -3.73258,
           "circulating_supply": 20124390.625,
           "total_supply": 20124390.625,
           "max_supply": 21000000.0,
           "ath": 3845411,
-          "ath_change_percentage": -61.27012,
+          "ath_change_percentage": -62.44448,
           "ath_date": "2025-10-06T10:57:42.000Z",
           "atl": 1998.66,
-          "atl_change_percentage": 74416.25968,
+          "atl_change_percentage": 72156.80007,
           "atl_date": "2013-07-04T16:00:00.000Z",
           "roi": null,
-          "last_updated": "2026-12-15T17:55:55.000Z",
-          "price_change_percentage_24h_in_currency": -3.39727,
-          "price_change_percentage_7d_in_currency": -3.0536
+          "last_updated": "2026-12-16T10:46:48.000Z",
+          "price_change_percentage_24h_in_currency": -3.71143,
+          "price_change_percentage_7d_in_currency": -9.7439
         },
         "tether": {
           "id": "tether",
@@ -126,29 +126,29 @@
           "name": "Tether",
           "image": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
           "current_price": 33.08,
-          "market_cap": 5686204901923,
+          "market_cap": 5686403885943,
           "market_cap_rank": 2,
-          "fully_diluted_valuation": 5867050740942,
-          "total_volume": 1759320395149,
+          "fully_diluted_valuation": 5867256053512,
+          "total_volume": 1525795985722,
           "high_24h": 33.09,
           "low_24h": 33.07,
-          "price_change_24h": -0.007328588556603677,
-          "price_change_percentage_24h": 0.07624,
-          "market_cap_change_24h": -1258895594.8759766,
-          "market_cap_change_percentage_24h": -0.02213,
+          "price_change_24h": -0.00851086288517422,
+          "price_change_percentage_24h": -0.02911,
+          "market_cap_change_24h": -1462960443.2841797,
+          "market_cap_change_percentage_24h": -0.02572,
           "circulating_supply": 171893315991.7403,
           "total_supply": 177360264771.9162,
           "max_supply": null,
           "ath": 40.46,
-          "ath_change_percentage": -18.24905,
+          "ath_change_percentage": -18.24617,
           "ath_date": "2018-07-23T16:00:00.000Z",
           "atl": 25.15,
-          "atl_change_percentage": 31.53639,
+          "atl_change_percentage": 31.54101,
           "atl_date": "2021-05-19T05:05:54.000Z",
           "roi": null,
-          "last_updated": "2026-12-15T17:55:55.000Z",
-          "price_change_percentage_24h_in_currency": 0.07624,
-          "price_change_percentage_7d_in_currency": -0.0349
+          "last_updated": "2026-12-16T10:46:48.000Z",
+          "price_change_percentage_24h_in_currency": -0.02911,
+          "price_change_percentage_7d_in_currency": -0.0512
         }
       },
       "inferred": false
@@ -156,12 +156,12 @@
     "usdt_usd": {
       "symbol": "USDT",
       "quote_currency": "USD",
-      "price": 0.999285,
-      "market_cap": 171770499499.0,
-      "volume_24h": 53146052291.0,
-      "change_24h_pct": -0.02215,
-      "change_7d_pct": -0.0349,
-      "observed_at": "2026-12-15T17:56:24.781974+00:00",
+      "price": 0.999057,
+      "market_cap": 171731159558.0,
+      "volume_24h": 46079511609.0,
+      "change_24h_pct": -0.02562,
+      "change_7d_pct": -0.0512,
+      "observed_at": "2026-12-16T10:47:55.561789+00:00",
       "provider": "coingecko",
       "source_url": "https://api.coingecko.com/api/v3/coins/markets",
       "raw": {
@@ -170,70 +170,97 @@
           "symbol": "btc",
           "name": "Bitcoin",
           "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-          "current_price": 44990,
-          "market_cap": 905544052958,
+          "current_price": 43614,
+          "market_cap": 877709469745,
           "market_cap_rank": 1,
-          "fully_diluted_valuation": 905544052958,
-          "total_volume": 38984489054,
-          "high_24h": 46815,
-          "low_24h": 43666,
-          "price_change_24h": -1628.0107334983986,
-          "price_change_percentage_24h": -3.49224,
-          "market_cap_change_24h": -32613022157.8927,
-          "market_cap_change_percentage_24h": -3.47629,
+          "fully_diluted_valuation": 877709469745,
+          "total_volume": 32617821845,
+          "high_24h": 45936,
+          "low_24h": 43560,
+          "price_change_24h": -1691.0548763290062,
+          "price_change_percentage_24h": -3.70806,
+          "market_cap_change_24h": -34031448899.55603,
+          "market_cap_change_percentage_24h": -3.73258,
           "circulating_supply": 20124390.625,
           "total_supply": 20124390.625,
           "max_supply": 21000000.0,
           "ath": 126080,
-          "ath_change_percentage": -64.31635,
+          "ath_change_percentage": -65.40748,
           "ath_date": "2025-10-06T10:57:42.000Z",
           "atl": 67.81,
-          "atl_change_percentage": 66247.97956,
+          "atl_change_percentage": 64219.21061,
           "atl_date": "2013-07-05T16:00:00.000Z",
           "roi": null,
-          "last_updated": "2026-12-15T17:55:55.000Z",
-          "price_change_percentage_24h_in_currency": -3.49224,
-          "price_change_percentage_7d_in_currency": -3.0536
+          "last_updated": "2026-12-16T10:46:48.000Z",
+          "price_change_percentage_24h_in_currency": -3.70806,
+          "price_change_percentage_7d_in_currency": -9.7439
         },
         "tether": {
           "id": "tether",
           "symbol": "usdt",
           "name": "Tether",
           "image": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
-          "current_price": 0.999285,
-          "market_cap": 171770499499,
+          "current_price": 0.999057,
+          "market_cap": 171731159558,
           "market_cap_rank": 2,
-          "fully_diluted_valuation": 177233542185,
-          "total_volume": 53146052291,
-          "high_24h": 0.999526,
-          "low_24h": 0.99906,
-          "price_change_24h": -0.00022138409338035,
-          "price_change_percentage_24h": -0.02215,
-          "market_cap_change_24h": -38029077.19262695,
-          "market_cap_change_percentage_24h": -0.02213,
+          "fully_diluted_valuation": 177192951064,
+          "total_volume": 46079511609,
+          "high_24h": 0.999363,
+          "low_24h": 0.998871,
+          "price_change_24h": -0.000257030696627192,
+          "price_change_percentage_24h": -0.02562,
+          "market_cap_change_24h": -44181858.75491333,
+          "market_cap_change_percentage_24h": -0.02572,
           "circulating_supply": 171893315991.7403,
           "total_supply": 177360264771.9162,
           "max_supply": null,
           "ath": 1.32,
-          "ath_change_percentage": -24.47367,
+          "ath_change_percentage": -24.49095,
           "ath_date": "2018-07-23T16:00:00.000Z",
           "atl": 0.572521,
-          "atl_change_percentage": 74.54126,
+          "atl_change_percentage": 74.50131,
           "atl_date": "2015-03-01T16:00:00.000Z",
           "roi": null,
-          "last_updated": "2026-12-15T17:55:55.000Z",
-          "price_change_percentage_24h_in_currency": -0.02215,
-          "price_change_percentage_7d_in_currency": -0.0349
+          "last_updated": "2026-12-16T10:46:48.000Z",
+          "price_change_percentage_24h_in_currency": -0.02562,
+          "price_change_percentage_7d_in_currency": -0.0512
         }
       },
       "inferred": false
     },
-    "btc_dominance": 53.57709181390683,
-    "usdt_depeg": 0.0007150000000000212,
+    "btc_dominance": 52.95486167540263,
+    "usdt_depeg": 0.0009430000000000271,
     "provider_status": "success",
     "warnings": []
   },
   "top_events": [
+    {
+      "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+      "summary": "As part of ongoing harmonization efforts, today senior officials from the Securities and Exchange Commission (SEC) and the Commodity Futures Trading Commission (CFTC) participated in a summit with officials from the Financial Industry Regulatory…",
+      "event_time": "2026-12-15T18:00:14+00:00",
+      "source_name": "U.S. SEC",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+      "affected_assets": [],
+      "impact_direction": "neutral",
+      "short_term_impact": "需與價格、成交量及官方資料交叉驗證。",
+      "medium_term_impact": "若事件延續，可能改變風險偏好或合規成本。",
+      "confidence": 0.9,
+      "classification": "fact",
+      "evidence": [
+        "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa"
+      ],
+      "topic": "Regulation",
+      "importance": 0.64,
+      "quality_score": 96,
+      "governance": {
+        "tier": "T1",
+        "source_type": "official_primary",
+        "claim_scope": "Only confirms official SEC actions, releases, and statements.",
+        "verification_status": "primary_source",
+        "requires_confirmation": false,
+        "conflict_note": null
+      }
+    },
     {
       "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
       "summary": "The Securities and Exchange Commission today approved the 2027 budget for the Public Company Accounting Oversight Board (PCAOB) and the related accounting support fee.The 2027 PCAOB budget totals $349.9 million. The 2027 budget reflects a 3.4% ($12.2…",
@@ -256,6 +283,33 @@
         "tier": "T1",
         "source_type": "official_primary",
         "claim_scope": "Only confirms official SEC actions, releases, and statements.",
+        "verification_status": "primary_source",
+        "requires_confirmation": false,
+        "conflict_note": null
+      }
+    },
+    {
+      "title": "Joint Readout of CFTC-SEC Examinations Summit with FINRA and NFA",
+      "summary": "",
+      "event_time": "2026-12-15T18:52:36+00:00",
+      "source_name": "U.S. CFTC",
+      "source_url": "https://www.cftc.gov/PressRoom/PressReleases/9337-26",
+      "affected_assets": [],
+      "impact_direction": "neutral",
+      "short_term_impact": "需與價格、成交量及官方資料交叉驗證。",
+      "medium_term_impact": "若事件延續，可能改變風險偏好或合規成本。",
+      "confidence": 0.9,
+      "classification": "fact",
+      "evidence": [
+        "https://www.cftc.gov/PressRoom/PressReleases/9337-26"
+      ],
+      "topic": "Regulation",
+      "importance": 0.64,
+      "quality_score": 96,
+      "governance": {
+        "tier": "T1",
+        "source_type": "official_primary",
+        "claim_scope": "Only confirms official CFTC actions, releases, and statements.",
         "verification_status": "primary_source",
         "requires_confirmation": false,
         "conflict_note": null
@@ -291,7 +345,7 @@
     {
       "title": "Here’s what happened in crypto today",
       "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg\" alt=\"Here’s what happened in crypto today\" class=\"type:primaryImage\"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>",
-      "event_time": "2026-12-15T13:46:23+00:00",
+      "event_time": "2026-12-16T05:54:59+00:00",
       "source_name": "Cointelegraph",
       "source_url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "affected_assets": [
@@ -318,11 +372,11 @@
       }
     },
     {
-      "title": "US regulator kicks off stablecoin licensing under new federal rules",
-      "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9V6A6WY314T41SDT4DS9WB6/hi-the-defi-stack-stablecoins-exchanges-synthetics-money-markets-and-insurance-spain.jpg\" alt=\"US regulator kicks off stablecoin licensing under new federal rules\" class=\"type:primaryImage\"></p><p>The OCC is offering existing stablecoin issuers temporary waivers to continue operating as the GENIUS Act takes effect on Jan. 18.</p>",
-      "event_time": "2026-12-14T21:51:41+00:00",
+      "title": "WisdomTree secures SEC relief for tokenized ETF shares",
+      "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XG0QYEBFZGMX2DMHA0TF9W/hi-why-weisdomtree-needs-a-stablecoin-1.png\" alt=\"WisdomTree secures SEC relief for tokenized ETF shares\" class=\"type:primaryImage\"></p><p>The regulatory relief could open new trading and settlement channels for the $16 trillion US ETF industry without requiring issuers to create separate funds.</p>",
+      "event_time": "2026-12-15T21:47:40+00:00",
       "source_name": "Cointelegraph",
-      "source_url": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source_url": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "affected_assets": [
         "USDT"
       ],
@@ -332,7 +386,7 @@
       "confidence": 0.55,
       "classification": "inference",
       "evidence": [
-        "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       ],
       "topic": "Regulation",
       "importance": 0.5265,
@@ -344,6 +398,35 @@
         "verification_status": "requires_confirmation",
         "requires_confirmation": true,
         "conflict_note": null
+      }
+    },
+    {
+      "title": "Lyn Alden on Bitcoin & AI Hacking’s Threat to Markets",
+      "summary": "<div class=\"rss-video-container\" style=\"margin-bottom: 20px;\"><a href=\"https://www.youtube.com/watch?v=xVD7HicfNIo\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"display:block; position:relative; text-decoration:none;\"><img src=\"https://img.youtube.com/vi/xVD7HicfNIo/hqdefault.jpg\" alt=\"Watch video\" style=\"display:block; width:100%; aspect-ratio:16/9; object-fit:cover; margin:0; border-radius:8px;\" /><span style=\"position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:68px",
+      "event_time": "2026-12-15T20:00:53+00:00",
+      "source_name": "Bitcoin Magazine",
+      "source_url": "https://bitcoinmagazine.com/videos/lyn-alden-on-bitcoin-ai-hackings-threat-to-markets",
+      "affected_assets": [
+        "BTC"
+      ],
+      "impact_direction": "neutral",
+      "short_term_impact": "需與價格、成交量及官方資料交叉驗證。",
+      "medium_term_impact": "若事件延續，可能改變風險偏好或合規成本。",
+      "confidence": 0.53,
+      "classification": "inference",
+      "evidence": [
+        "https://bitcoinmagazine.com/videos/lyn-alden-on-bitcoin-ai-hackings-threat-to-markets"
+      ],
+      "topic": "Security",
+      "importance": 0.521,
+      "quality_score": 58,
+      "governance": {
+        "tier": "T3",
+        "source_type": "specialist_media",
+        "claim_scope": "Use for Bitcoin-focused discovery and context; material claims require corroboration.",
+        "verification_status": "requires_confirmation",
+        "requires_confirmation": true,
+        "conflict_note": "Bitcoin-focused editorial source; broader market claims should be checked against independent sources."
       }
     },
     {
@@ -376,6 +459,33 @@
       }
     },
     {
+      "title": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
+      "summary": "Experts at a roundtable on 24/7 derivatives trading suggested only a limited range of products is likely ready to join the digital assets sector in nonstop activity.",
+      "event_time": "2026-12-15T21:19:08+00:00",
+      "source_name": "CoinDesk",
+      "source_url": "https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action",
+      "affected_assets": [],
+      "impact_direction": "neutral",
+      "short_term_impact": "需與價格、成交量及官方資料交叉驗證。",
+      "medium_term_impact": "若事件延續，可能改變風險偏好或合規成本。",
+      "confidence": 0.58,
+      "classification": "inference",
+      "evidence": [
+        "https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action"
+      ],
+      "topic": "Regulation",
+      "importance": 0.4368,
+      "quality_score": 64,
+      "governance": {
+        "tier": "T3",
+        "source_type": "specialist_media",
+        "claim_scope": "Use for discovery and context; material claims require corroboration.",
+        "verification_status": "requires_confirmation",
+        "requires_confirmation": true,
+        "conflict_note": "Publisher discloses ownership by Bullish; related coverage requires extra care."
+      }
+    },
+    {
       "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
       "summary": "The SEC staff's no-action letter could provide a blueprint for other asset managers looking to issue blockchain-based shares within regulated ETFs.",
       "event_time": "2026-12-15T17:43:48+00:00",
@@ -401,126 +511,16 @@
         "requires_confirmation": true,
         "conflict_note": "Publisher discloses ownership by Bullish; related coverage requires extra care."
       }
-    },
-    {
-      "title": "Nvidia gives Amazon nearly a year to pay for AI chips as shares hit new lows",
-      "summary": "Amazon and Meta secured longer payment terms as they develop alternatives to Nvidia’s chips and face pressure over rising AI spending.",
-      "event_time": "2026-12-15T10:21:44+00:00",
-      "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/markets/2026/12/15/nvidia-gives-amazon-nearly-a-year-to-pay-for-ai-chips-as-shares-hit-new-lows",
-      "affected_assets": [],
-      "impact_direction": "neutral",
-      "short_term_impact": "需與價格、成交量及官方資料交叉驗證。",
-      "medium_term_impact": "若事件延續，可能改變風險偏好或合規成本。",
-      "confidence": 0.58,
-      "classification": "inference",
-      "evidence": [
-        "https://www.coindesk.com/markets/2026/12/15/nvidia-gives-amazon-nearly-a-year-to-pay-for-ai-chips-as-shares-hit-new-lows"
-      ],
-      "topic": "Regulation",
-      "importance": 0.4368,
-      "quality_score": 64,
-      "governance": {
-        "tier": "T3",
-        "source_type": "specialist_media",
-        "claim_scope": "Use for discovery and context; material claims require corroboration.",
-        "verification_status": "requires_confirmation",
-        "requires_confirmation": true,
-        "conflict_note": "Publisher discloses ownership by Bullish; related coverage requires extra care."
-      }
-    },
-    {
-      "title": "SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF",
-      "summary": "On Tuesday, the SEC's Division of Corporation Finance said it would not recommend charges against WisdomTree for its operation of that ETF.",
-      "event_time": "2026-12-15T17:37:29+00:00",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
-      "affected_assets": [],
-      "impact_direction": "neutral",
-      "short_term_impact": "需與價格、成交量及官方資料交叉驗證。",
-      "medium_term_impact": "若事件延續，可能改變風險偏好或合規成本。",
-      "confidence": 0.57,
-      "classification": "inference",
-      "evidence": [
-        "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657"
-      ],
-      "topic": "Regulation",
-      "importance": 0.4349,
-      "quality_score": 63,
-      "governance": {
-        "tier": "T3",
-        "source_type": "specialist_media",
-        "claim_scope": "Use for discovery and context; material claims require corroboration.",
-        "verification_status": "requires_confirmation",
-        "requires_confirmation": true,
-        "conflict_note": "Crypto specialist media; historical ownership/funding concerns require source cross-checks."
-      }
-    },
-    {
-      "title": "Coinbase brings stock perps to the US with 57 listings, including JPMorgan, Visa and Tesla",
-      "summary": "Coinbase has launched perpetual futures tied to 55 stocks and two exchange-traded funds on its regulated U.S. derivatives platform.",
-      "event_time": "2026-12-15T16:00:00+00:00",
-      "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631",
-      "affected_assets": [],
-      "impact_direction": "neutral",
-      "short_term_impact": "需與價格、成交量及官方資料交叉驗證。",
-      "medium_term_impact": "若事件延續，可能改變風險偏好或合規成本。",
-      "confidence": 0.57,
-      "classification": "inference",
-      "evidence": [
-        "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631"
-      ],
-      "topic": "Regulation",
-      "importance": 0.4349,
-      "quality_score": 63,
-      "governance": {
-        "tier": "T3",
-        "source_type": "specialist_media",
-        "claim_scope": "Use for discovery and context; material claims require corroboration.",
-        "verification_status": "requires_confirmation",
-        "requires_confirmation": true,
-        "conflict_note": "Crypto specialist media; historical ownership/funding concerns require source cross-checks."
-      }
-    },
-    {
-      "title": "Nakamoto and UTXO Report Explains Bitcoin’s Proposed Quantum Upgrade Built on SHRINCS",
-      "summary": "<p><a rel=\"nofollow\" href=\"https://bitcoinmagazine.com\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/Nakamoto-and-UTXO-Report-Explains-Bitcoins-Proposed-Quantum-Upgrade-Built-on-SHRINCS.jpg\" style=\"display: block; margin: 1em auto\"><br />\n<a rel=\"nofollow\" href=\"https://bitcoinmagazine.com/news/nakamoto-and-utxo-report-explains-bitcoins\">Nakamoto and UTXO Report Explains Bitcoin’s Proposed Quantum Upgrade Built on SHRINCS</a></p>\n<p>The first instal",
-      "event_time": "2026-12-15T17:36:07+00:00",
-      "source_name": "Bitcoin Magazine",
-      "source_url": "https://bitcoinmagazine.com/news/nakamoto-and-utxo-report-explains-bitcoins",
-      "affected_assets": [
-        "BTC"
-      ],
-      "impact_direction": "neutral",
-      "short_term_impact": "需與價格、成交量及官方資料交叉驗證。",
-      "medium_term_impact": "若事件延續，可能改變風險偏好或合規成本。",
-      "confidence": 0.53,
-      "classification": "inference",
-      "evidence": [
-        "https://bitcoinmagazine.com/news/nakamoto-and-utxo-report-explains-bitcoins"
-      ],
-      "topic": "Market",
-      "importance": 0.3978,
-      "quality_score": 58,
-      "governance": {
-        "tier": "T3",
-        "source_type": "specialist_media",
-        "claim_scope": "Use for Bitcoin-focused discovery and context; material claims require corroboration.",
-        "verification_status": "requires_confirmation",
-        "requires_confirmation": true,
-        "conflict_note": "Bitcoin-focused editorial source; broader market claims should be checked against independent sources."
-      }
     }
   ],
   "source_updates": [
     {
       "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
-      "event_time": "2026-12-15T17:43:48+00:00",
-      "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
-      "original_summary": "The SEC staff's no-action letter could provide a blueprint for other asset managers looking to issue blockchain-based shares within regulated ETFs.",
-      "topic": "Regulation",
+      "source_url": "https://www.coindesk.com/markets/2026/12/16/a-100-year-old-wall-street-signal-flashes-red-as-u-s-rates-head-higher-may-foretell-deeper-slide",
+      "event_time": "2026-12-16T10:45:46+00:00",
+      "title": "A 100-year old Wall Street signal flashes red as U.S. rates head higher, may foretell deeper slide",
+      "original_summary": "A classic Dow Theory sell signal just fired and the Fed's rate-hike plans could make it worse, according to one analyst.",
+      "topic": "Market",
       "governance": {
         "tier": "T3",
         "source_type": "specialist_media",
@@ -534,11 +534,11 @@
     },
     {
       "source_name": "Cointelegraph",
-      "source_url": "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "event_time": "2026-12-15T17:38:26+00:00",
-      "title": "Google Cloud shuts down blockchain node services amid institutional push",
-      "original_summary": "The tech giant is ending two developer-facing services four years after establishing a dedicated digital assets team to attract crypto businesses.",
-      "topic": "Market",
+      "source_url": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "event_time": "2026-12-16T10:26:07+00:00",
+      "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
+      "original_summary": "The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation.",
+      "topic": "Regulation",
       "governance": {
         "tier": "T3",
         "source_type": "specialist_media",
@@ -552,11 +552,11 @@
     },
     {
       "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
-      "event_time": "2026-12-15T17:37:29+00:00",
-      "title": "SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF",
-      "original_summary": "On Tuesday, the SEC's Division of Corporation Finance said it would not recommend charges against WisdomTree for its operation of that ETF.",
-      "topic": "Regulation",
+      "source_url": "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746",
+      "event_time": "2026-12-16T06:34:54+00:00",
+      "title": "Ark Invest buys Coinbase and Circle shares as both hit fresh 52-week lows",
+      "original_summary": "Cathie Wood-led Ark Invest bought $8.1 million in Coinbase shares and $8.1 million in Circle shares through its ARKK ETF on Tuesday.",
+      "topic": "ETF",
       "governance": {
         "tier": "T3",
         "source_type": "specialist_media",
@@ -570,10 +570,10 @@
     },
     {
       "source_name": "Bitcoin Magazine",
-      "source_url": "https://bitcoinmagazine.com/news/nakamoto-and-utxo-report-explains-bitcoins",
-      "event_time": "2026-12-15T17:36:07+00:00",
-      "title": "Nakamoto and UTXO Report Explains Bitcoin’s Proposed Quantum Upgrade Built on SHRINCS",
-      "original_summary": "Bitcoin Magazine Nakamoto and UTXO Report Explains Bitcoin’s Proposed Quantum Upgrade Built on SHRINCS The first instal",
+      "source_url": "https://bitcoinmagazine.com/videos/yale-cryptographer-reveals-new-method-to-make-your-bitcoin-quantum-safe",
+      "event_time": "2026-12-15T23:00:52+00:00",
+      "title": "Yale Cryptographer Reveals New Method to Make Your Bitcoin Quantum-Safe",
+      "original_summary": "<span style=\"position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:68px",
       "topic": "Market",
       "governance": {
         "tier": "T3",
@@ -587,16 +587,16 @@
       "available": true
     },
     {
-      "source_name": "U.S. SEC",
-      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
-      "event_time": "2026-12-14T16:45:00+00:00",
-      "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
-      "original_summary": "The Securities and Exchange Commission today approved the 2027 budget for the Public Company Accounting Oversight Board (PCAOB) and the related accounting support fee.The 2027 PCAOB budget totals $349.9 million. The 2027 budget reflects a 3.4% ($12.2…",
+      "source_name": "U.S. CFTC",
+      "source_url": "https://www.cftc.gov/PressRoom/PressReleases/9337-26",
+      "event_time": "2026-12-15T18:52:36+00:00",
+      "title": "Joint Readout of CFTC-SEC Examinations Summit with FINRA and NFA",
+      "original_summary": "",
       "topic": "Regulation",
       "governance": {
         "tier": "T1",
         "source_type": "official_primary",
-        "claim_scope": "Only confirms official SEC actions, releases, and statements.",
+        "claim_scope": "Only confirms official CFTC actions, releases, and statements.",
         "verification_status": "primary_source",
         "requires_confirmation": false,
         "conflict_note": null
@@ -605,16 +605,16 @@
       "available": true
     },
     {
-      "source_name": "U.S. CFTC",
-      "source_url": "https://www.cftc.gov/PressRoom/PressReleases/9336-26",
-      "event_time": "2026-12-14T15:42:10+00:00",
-      "title": "CFTC Announces December 16 Launch Date for Semiweekly Publication of the COT Report",
-      "original_summary": "",
+      "source_name": "U.S. SEC",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+      "event_time": "2026-12-15T18:00:14+00:00",
+      "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+      "original_summary": "As part of ongoing harmonization efforts, today senior officials from the Securities and Exchange Commission (SEC) and the Commodity Futures Trading Commission (CFTC) participated in a summit with officials from the Financial Industry Regulatory…",
       "topic": "Regulation",
       "governance": {
         "tier": "T1",
         "source_type": "official_primary",
-        "claim_scope": "Only confirms official CFTC actions, releases, and statements.",
+        "claim_scope": "Only confirms official SEC actions, releases, and statements.",
         "verification_status": "primary_source",
         "requires_confirmation": false,
         "conflict_note": null
@@ -732,14 +732,14 @@
     }
   ],
   "beginner_brief": {
-    "headline": "BTC 24 小時 -3.49%；本次納入 10 則事件，其中 8 則尚待交叉確認。",
+    "headline": "BTC 24 小時 -3.71%；本次納入 10 則事件，其中 6 則尚待交叉確認。",
     "takeaways": [
-      "BTC/USD 44,990.00，24 小時 -3.49%。 USDT/USD 0.9993，偏離 1 USD 0.072%。 這是行情讀值，不是預測。",
-      "本日有 2 則官方一手資訊；媒體報導不作為單一事實依據。",
+      "BTC/USD 43,614.00，24 小時 -3.71%。 USDT/USD 0.9991，偏離 1 USD 0.094%。 這是行情讀值，不是預測。",
+      "本日有 4 則官方一手資訊；媒體報導不作為單一事實依據。",
       "請先從「來源雷達」開啟原文，再決定是否需要繼續追蹤。"
     ]
   },
-  "market_reading": "BTC/USD 44,990.00，24 小時 -3.49%。 USDT/USD 0.9993，偏離 1 USD 0.072%。 這是行情讀值，不是預測。",
+  "market_reading": "BTC/USD 43,614.00，24 小時 -3.71%。 USDT/USD 0.9991，偏離 1 USD 0.094%。 這是行情讀值，不是預測。",
   "learning_corner": [
     {
       "term": "一手來源",
@@ -755,22 +755,21 @@
     }
   ],
   "risks": [
-    "8 則重點事件為媒體資訊，不應作為單一交易依據。"
+    "6 則重點事件為媒體資訊，不應作為單一交易依據。"
   ],
   "watchlist_24_72h": [
     "追蹤 監管 是否出現官方公告、數據驗證或獨立交叉確認。",
-    "追蹤 資安 是否出現官方公告、數據驗證或獨立交叉確認。",
-    "追蹤 市場 是否出現官方公告、數據驗證或獨立交叉確認。"
+    "追蹤 資安 是否出現官方公告、數據驗證或獨立交叉確認。"
   ],
   "deep_analysis": null,
   "sources": [
     {
       "source_name": "CoinDesk",
-      "source_url": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
-      "event_time": "2026-12-15T17:43:48+00:00",
-      "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
-      "original_summary": "The SEC staff's no-action letter could provide a blueprint for other asset managers looking to issue blockchain-based shares within regulated ETFs.",
-      "topic": "Regulation",
+      "source_url": "https://www.coindesk.com/markets/2026/12/16/a-100-year-old-wall-street-signal-flashes-red-as-u-s-rates-head-higher-may-foretell-deeper-slide",
+      "event_time": "2026-12-16T10:45:46+00:00",
+      "title": "A 100-year old Wall Street signal flashes red as U.S. rates head higher, may foretell deeper slide",
+      "original_summary": "A classic Dow Theory sell signal just fired and the Fed's rate-hike plans could make it worse, according to one analyst.",
+      "topic": "Market",
       "governance": {
         "tier": "T3",
         "source_type": "specialist_media",
@@ -784,11 +783,11 @@
     },
     {
       "source_name": "Cointelegraph",
-      "source_url": "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "event_time": "2026-12-15T17:38:26+00:00",
-      "title": "Google Cloud shuts down blockchain node services amid institutional push",
-      "original_summary": "The tech giant is ending two developer-facing services four years after establishing a dedicated digital assets team to attract crypto businesses.",
-      "topic": "Market",
+      "source_url": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "event_time": "2026-12-16T10:26:07+00:00",
+      "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
+      "original_summary": "The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation.",
+      "topic": "Regulation",
       "governance": {
         "tier": "T3",
         "source_type": "specialist_media",
@@ -802,11 +801,11 @@
     },
     {
       "source_name": "The Block",
-      "source_url": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
-      "event_time": "2026-12-15T17:37:29+00:00",
-      "title": "SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF",
-      "original_summary": "On Tuesday, the SEC's Division of Corporation Finance said it would not recommend charges against WisdomTree for its operation of that ETF.",
-      "topic": "Regulation",
+      "source_url": "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746",
+      "event_time": "2026-12-16T06:34:54+00:00",
+      "title": "Ark Invest buys Coinbase and Circle shares as both hit fresh 52-week lows",
+      "original_summary": "Cathie Wood-led Ark Invest bought $8.1 million in Coinbase shares and $8.1 million in Circle shares through its ARKK ETF on Tuesday.",
+      "topic": "ETF",
       "governance": {
         "tier": "T3",
         "source_type": "specialist_media",
@@ -820,10 +819,10 @@
     },
     {
       "source_name": "Bitcoin Magazine",
-      "source_url": "https://bitcoinmagazine.com/news/nakamoto-and-utxo-report-explains-bitcoins",
-      "event_time": "2026-12-15T17:36:07+00:00",
-      "title": "Nakamoto and UTXO Report Explains Bitcoin’s Proposed Quantum Upgrade Built on SHRINCS",
-      "original_summary": "Bitcoin Magazine Nakamoto and UTXO Report Explains Bitcoin’s Proposed Quantum Upgrade Built on SHRINCS The first instal",
+      "source_url": "https://bitcoinmagazine.com/videos/yale-cryptographer-reveals-new-method-to-make-your-bitcoin-quantum-safe",
+      "event_time": "2026-12-15T23:00:52+00:00",
+      "title": "Yale Cryptographer Reveals New Method to Make Your Bitcoin Quantum-Safe",
+      "original_summary": "<span style=\"position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:68px",
       "topic": "Market",
       "governance": {
         "tier": "T3",
@@ -837,16 +836,16 @@
       "available": true
     },
     {
-      "source_name": "U.S. SEC",
-      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
-      "event_time": "2026-12-14T16:45:00+00:00",
-      "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
-      "original_summary": "The Securities and Exchange Commission today approved the 2027 budget for the Public Company Accounting Oversight Board (PCAOB) and the related accounting support fee.The 2027 PCAOB budget totals $349.9 million. The 2027 budget reflects a 3.4% ($12.2…",
+      "source_name": "U.S. CFTC",
+      "source_url": "https://www.cftc.gov/PressRoom/PressReleases/9337-26",
+      "event_time": "2026-12-15T18:52:36+00:00",
+      "title": "Joint Readout of CFTC-SEC Examinations Summit with FINRA and NFA",
+      "original_summary": "",
       "topic": "Regulation",
       "governance": {
         "tier": "T1",
         "source_type": "official_primary",
-        "claim_scope": "Only confirms official SEC actions, releases, and statements.",
+        "claim_scope": "Only confirms official CFTC actions, releases, and statements.",
         "verification_status": "primary_source",
         "requires_confirmation": false,
         "conflict_note": null
@@ -855,16 +854,16 @@
       "available": true
     },
     {
-      "source_name": "U.S. CFTC",
-      "source_url": "https://www.cftc.gov/PressRoom/PressReleases/9336-26",
-      "event_time": "2026-12-14T15:42:10+00:00",
-      "title": "CFTC Announces December 16 Launch Date for Semiweekly Publication of the COT Report",
-      "original_summary": "",
+      "source_name": "U.S. SEC",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+      "event_time": "2026-12-15T18:00:14+00:00",
+      "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+      "original_summary": "As part of ongoing harmonization efforts, today senior officials from the Securities and Exchange Commission (SEC) and the Commodity Futures Trading Commission (CFTC) participated in a summit with officials from the Financial Industry Regulatory…",
       "topic": "Regulation",
       "governance": {
         "tier": "T1",
         "source_type": "official_primary",
-        "claim_scope": "Only confirms official CFTC actions, releases, and statements.",
+        "claim_scope": "Only confirms official SEC actions, releases, and statements.",
         "verification_status": "primary_source",
         "requires_confirmation": false,
         "conflict_note": null
@@ -984,11 +983,11 @@
   "data_quality": {
     "event_count": 10,
     "source_diversity": {
-      "independent_sources": 6,
-      "largest_source": "cointelegraph.com",
+      "independent_sources": 5,
+      "largest_source": "www.sec.gov",
       "largest_source_share": 0.2,
-      "primary_source_events": 2,
-      "requires_confirmation_events": 8
+      "primary_source_events": 4,
+      "requires_confirmation_events": 6
     },
     "warnings": []
   },
